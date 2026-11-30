@@ -13,7 +13,7 @@ You can explain what this project does, its purpose, and key features.
 
 ## Demo
 You can add a live demo link here if you have GitHub Pages deployed:
-[Live Demo](https://chinpsai.github.io/Rectication/)
+[Live Demo](https://chinpsai.github.io/Rectification/)
 
 ## How to Use
 1. Clone this repository
